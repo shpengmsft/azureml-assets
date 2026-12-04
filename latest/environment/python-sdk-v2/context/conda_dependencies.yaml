@@ -7,11 +7,11 @@ dependencies:
     - pip==26.0.1
     - azure-ai-ml==1.35.2
     - azure-identity==1.27.1
-    - cryptography==51.0.0
+    - cryptography==51.0.1
     - certifi==2026.11.20
     - urllib3==2.8.0
     - paramiko==5.1.0
-    - idna==3.20
+    - idna==3.21
     - tqdm==4.70.1
     - wheel>=0.46.2
     - setuptools>=75.8.0
