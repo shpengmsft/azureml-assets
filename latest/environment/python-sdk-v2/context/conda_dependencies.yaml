@@ -9,9 +9,9 @@ dependencies:
     - azure-identity==1.27.1
     - cryptography==51.0.1
     - certifi==2026.11.20
-    - urllib3==2.8.0
+    - urllib3==2.8.1
     - paramiko==5.1.0
     - idna==3.22
-    - tqdm==4.70.1
+    - tqdm==4.70.2
     - wheel>=0.46.2
     - setuptools>=75.8.0
