@@ -5,7 +5,7 @@ dependencies:
   - python=3.10
   - pip:
     - pip==26.0.1
-    - azure-ai-ml==1.35.2
+    - azure-ai-ml==1.36.0
     - azure-identity==1.27.1
     - cryptography==51.0.1
     - certifi==2026.11.20
